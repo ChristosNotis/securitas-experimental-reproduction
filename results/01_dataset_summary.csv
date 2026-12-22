@@ -1,0 +1,8 @@
+﻿category,app_train,app_test,sec_train,sec_test,app_train_sec_train,app_train_sec_test,app_test_sec_train,app_test_sec_test
+chat,214,55,209,60,167,47,42,13
+email,213,39,199,53,168,45,31,8
+file_transfer,482,137,526,93,399,83,127,10
+p2p,129,28,123,34,102,27,21,7
+streaming_multimedia,794,156,776,174,647,147,129,27
+voip,369,84,367,86,304,65,63,21
+TOTAL,2201,499,2200,500,1787,414,413,86
