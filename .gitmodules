@@ -1,0 +1,3 @@
+[submodule "Securitas"]
+	path = Securitas
+	url = https://github.com/xgr19/Securitas.git

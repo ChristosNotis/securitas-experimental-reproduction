@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Datasets and network captures
+/data/
+*.pcap
+*.pcapng
+*.pkl
+*.pickle
+
+# Trained models and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.onnx
+checkpoints/
+
+# Training logs and temporary outputs
+logs/
+wandb/
+runs/
+*.log
+*.tmp
+
+# Environment variables and credentials
+.env
+.env.*
+*.key
+*.pem
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Compressed datasets
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
