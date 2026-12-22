@@ -1,0 +1,8 @@
+﻿category,train,validation,test
+chat,188,27,54
+email,177,25,50
+file_transfer,433,62,124
+p2p,110,16,31
+streaming_multimedia,665,95,190
+voip,317,45,91
+TOTAL,1890,270,540
